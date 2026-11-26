@@ -1,0 +1,21 @@
+{
+  "levels": [
+    {
+      "number": 1,
+      "moves": 13,
+      "goals": [
+        {
+          "tile": 2,
+          "count": 16
+        },
+        {
+          "tile": 4,
+          "count": 12
+        }
+      ],
+      "blockers": [],
+      "scoreGoal": 0,
+      "clearWood": false
+    }
+  ]
+}
